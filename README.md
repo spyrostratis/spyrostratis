@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "I think of myself as a writer. Sometimes I write in English and sometimes I write in JavaScript." — Douglas Crockford
+ - 💡 Computer Science Quote: "The reason that we think computer science is about computers is pretty much the same reason that the Egyptians thought geometry was about surveying instruments: when some field is just getting started and you don't really understand it very well, it's very easy to confuse the essence of what you're doing with the tools that you use." — Hal Abelson
 <!-- CS_QUOTE_END -->
