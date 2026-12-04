@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "Very good professional programmers are ten times as productive as poor ones, at same training and two-year experience level." — Fred Brooks
+ - 💡 Computer Science Quote: "What a computer is to me is it's the most remarkable tool that we have ever come up with. It's the equivalent of a bicycle for our minds." — Steve Jobs
 <!-- CS_QUOTE_END -->
