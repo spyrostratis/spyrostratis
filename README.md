@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "I’ve never been a lover of existing code. Code by itself almost rots and it’s gotta be rewritten. Even when nothing has changed, for some reason it rots." — Ken Thompson
+ - 💡 Computer Science Quote: "The beginning of wisdom for a programmer is to recognize the difference between getting his program to work and getting it right." — Michael A. Jackson
 <!-- CS_QUOTE_END -->
