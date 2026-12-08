@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "Programming is the ultimate field for someone who likes to tinker." — Ray Ozzie
+ - 💡 Computer Science Quote: "It was on one of my journeys between the EDSAC room and the punching equipment the realization came over me with full force that a good part of the remainder of my life was going to be spent in finding errors in my own programs." — Maurice Wilkes
 <!-- CS_QUOTE_END -->
