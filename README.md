@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "Once a new technology starts rolling, if you’re not part of the steamroller, you’re part of the road." — Stewart Brand
+ - 💡 Computer Science Quote: "SQL, Lisp, and Haskell are the only programming languages that I've seen where one spends more time thinking than typing." — Philip Greenspun
 <!-- CS_QUOTE_END -->
