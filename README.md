@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "SQL, Lisp, and Haskell are the only programming languages that I've seen where one spends more time thinking than typing." — Philip Greenspun
+ - 💡 Computer Science Quote: "I have no special talent. I am only passionately curious." — Albert Einstein
 <!-- CS_QUOTE_END -->
