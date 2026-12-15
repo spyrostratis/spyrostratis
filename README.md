@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "The errors which arise from the absence of facts are far more numerous and more durable than those which result from unsound reasoning respecting true data." — Charles Babbage
+ - 💡 Computer Science Quote: "Programming can be addictive." — Bob Carr
 <!-- CS_QUOTE_END -->
