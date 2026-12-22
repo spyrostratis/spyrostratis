@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "If builders built houses the way programmers built programs, the first woodpecker to come along would destroy civilization." — Gerald Weinberg
+ - 💡 Computer Science Quote: "A user interface should be so simple that a beginner in an emergency can understand it within 10 seconds." — Ted Nelson
 <!-- CS_QUOTE_END -->
