@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "A user interface should be so simple that a beginner in an emergency can understand it within 10 seconds." — Ted Nelson
+ - 💡 Computer Science Quote: "If you think your users are idiots, only idiots will use it." — Linus Torvalds
 <!-- CS_QUOTE_END -->
