@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "Fools ignore complexity. Pragmatists suffer it. Some can avoid it. Geniuses remove it." — Alan Perlis
+ - 💡 Computer Science Quote: "When there is no type hierarchy you don’t have to manage the type hierarchy." — Rob Pike
 <!-- CS_QUOTE_END -->
