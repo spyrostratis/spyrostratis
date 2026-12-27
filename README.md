@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "When there is no type hierarchy you don’t have to manage the type hierarchy." — Rob Pike
+ - 💡 Computer Science Quote: "All of our exalted technological progress, civilization for that matter, is comparable to an axe in the hand of a pathological criminal." — Albert Einstein
 <!-- CS_QUOTE_END -->
