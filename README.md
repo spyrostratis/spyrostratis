@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "All of our exalted technological progress, civilization for that matter, is comparable to an axe in the hand of a pathological criminal." — Albert Einstein
+ - 💡 Computer Science Quote: "The code you write makes you a programmer. The code you delete makes you a good one. The code you don't have to write makes you a great one." — Mario Fusco
 <!-- CS_QUOTE_END -->
