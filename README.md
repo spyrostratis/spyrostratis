@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "The code you write makes you a programmer. The code you delete makes you a good one. The code you don't have to write makes you a great one." — Mario Fusco
+ - 💡 Computer Science Quote: "The computing scientist’s main challenge is not to get confused by the complexities of his own making." — Edsger W. Dijkstra
 <!-- CS_QUOTE_END -->
