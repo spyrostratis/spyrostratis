@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "The computing scientist’s main challenge is not to get confused by the complexities of his own making." — Edsger W. Dijkstra
+ - 💡 Computer Science Quote: "No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first." — Andy Hunt (author)
 <!-- CS_QUOTE_END -->
