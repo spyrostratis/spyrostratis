@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "No one in the brief history of computing has ever written a piece of perfect software. It's unlikely that you'll be the first." — Andy Hunt (author)
+ - 💡 Computer Science Quote: "LISP has assisted a number of our most gifted fellow humans in thinking previously impossible thoughts." — Edsger W. Dijkstra
 <!-- CS_QUOTE_END -->
