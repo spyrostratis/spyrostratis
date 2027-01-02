@@ -46,5 +46,5 @@ You can click the Preview link to take a look at your changes.
 <!-- - 📫 How to reach me ...  --->
 
 <!-- CS_QUOTE -->
- - 💡 Computer Science Quote: "Every program has (at least) two purposes: the one for which it was written and another for which it wasn't." — Alan Perlis
+ - 💡 Computer Science Quote: "First learn computer science and all the theory. Next develop a programming style. Then forget all that and just hack." — George Carrette
 <!-- CS_QUOTE_END -->
